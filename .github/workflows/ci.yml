@@ -25,7 +25,7 @@ jobs:
 
       - name: Diff dependencies
         id: lockdelta
-        uses: lachaib/lockdelta@v0.1.10
+        uses: lachaib/lockdelta@v0.1.11
         with:
           pr-number: ${{ github.event.pull_request.number }}
           json-to-file: lockdelta.json
