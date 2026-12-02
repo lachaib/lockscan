@@ -57,7 +57,7 @@
     "commander": "15.1.0",
     "diff": "^9.0.0",
     "lockdelta": "^0.1.11",
-    "tar": "^7.5.23"
+    "tar": "^8.0.2"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
