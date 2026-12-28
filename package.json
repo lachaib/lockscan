@@ -55,7 +55,7 @@
     "@actions/github": "^9.1.1",
     "adm-zip": "^0.6.1",
     "commander": "15.1.0",
-    "diff": "^9.0.0",
+    "diff": "^10.0.1",
     "lockdelta": "^0.1.11",
     "tar": "^7.5.23"
   },
