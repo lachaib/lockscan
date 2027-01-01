@@ -53,7 +53,7 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "adm-zip": "^0.6.1",
+    "adm-zip": "^0.7.2",
     "commander": "15.1.0",
     "diff": "^9.0.0",
     "lockdelta": "^0.1.11",
